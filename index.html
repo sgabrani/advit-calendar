@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f7efe2">
-  <meta name="description" content="A December edition of the Museum of Us, from Sahiti to Advit.">
+  <meta name="description" content="A little December invitation for Advit.">
   <title>Advit Calendar</title>
   <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABdElEQVR42u2awQ3CMAxFE0/BFEgsgLgzRiWkTsABjnBgAiSkjsG9YgGkTsEWcAqq0qRJYyfEJT62afx+4tiuWilG7LTcvEUGduxaabsncwb3EQJc4G1swAXexgic4E2swA1eFwGCuUmOqz+ahYqAIqAIEKLa19mB2pjANjAnEWNMAwHN5ZrVTvQZ+mxedcD1cMqQsfl3FrJfiJji05mFUofU1AXzSqOpRITstncdaC7X76TVvjYKOTxuXnOZxoWGalAzZ3KmQ53XOye4GoM5Z8HdqO7UtKp9Eab7r/sTnSBQ7bQSsdiuguP+dX+ishvJ+4Bv7JvMFGpJmzkMPMXz/91OY1ePYh6UAGz8UswDv3SexSHGQFDsINkhngpDFX6kWcgXigo+Shp1wVHCR6sDNkhq+KiFTIeNAR+9EivoWPBkzRzbVqIIKALmIGDsI3LuduxaOY8Q4rgLihn0C5zgB4eYgwidEVwDcoYXwvK3ijIOv9t8AFMHr3oOVW1UAAAAAElFTkSuQmCC">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -311,65 +311,9 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
     }
-
-    /* The three stamps are illustrations of places in the letter. */
-    .personal-edition {
-      --ink: #42374c;
-      --wine: #873554;
-      --deep-wine: #712942;
-      --gold: #95602e;
-      background: var(--grain), radial-gradient(ellipse at 46% 34%, #fff8ec 5%, #f6ede3 61%, #ebdbe7 120%);
-    }
-    .personal-edition .botanical { opacity: .36; filter: sepia(.35) hue-rotate(230deg) saturate(.7); }
-    .personal-edition .welcome { font-size: clamp(4.6rem, 9vw, 7.4rem); }
-    .personal-edition .teaser { max-width: 30ch; color: #5e4c60; font-size: .98rem; }
-    .personal-edition .seal { font: italic clamp(21px, 3.2vw, 35px)/1 var(--serif); }
-    .seal-lettering { padding-bottom: .1em; }
-    .personal-edition .calendar-intro { max-width: 36rem; color: #524256; }
-    .personal-edition .door.available { border-color: #5c4965; background: var(--grain), linear-gradient(150deg, #75607e, #50425f); }
-    .personal-edition .door.opened { color: #4a3953; border-color: #9c86a2; background: var(--grain), #eee4ed; }
-    .personal-edition .door.opened .door-state { color: #5a4664; }
-    .personal-edition .door.birthday.available { border-color: var(--deep-wine); background: var(--grain), linear-gradient(142deg, #a6495a, #782b3e); }
-    .personal-edition .door.birthday.opened { color: var(--deep-wine); border-color: #aa6d72a6; background: var(--grain), #f6e2d9; }
-    .personal-edition .door.birthday.opened .door-state { color: var(--deep-wine); }
-    .personal-edition .card-copy { color: #544658; }
-    .cal-letter {
-      max-width: 37rem;
-      margin: 16px auto 0;
-      color: #6c3855;
-      font: italic clamp(1.45rem, 3vw, 2.05rem)/1.14 var(--serif);
-    }
-    .memory-stamps {
-      display: flex;
-      justify-content: center;
-      gap: clamp(14px, 4vw, 34px);
-      margin: 27px 0 17px;
-    }
-    .memory-stamp {
-      width: clamp(66px, 17vw, 104px);
-      margin: 0;
-      padding: 6px 6px 5px;
-      background: #fff5e6;
-      color: #65405a;
-      outline: 1px dashed #aa8a8d;
-      outline-offset: -3px;
-      box-shadow: 0 3px 7px #65405a1c, 0 1px 1px #65405a20;
-      transform: rotate(-7deg);
-    }
-    .memory-stamp:nth-child(2) { transform: translateY(-3px) rotate(4deg); }
-    .memory-stamp:nth-child(3) { transform: rotate(7deg); }
-    .memory-stamp img { display: block; width: 100%; height: auto; aspect-ratio: 180 / 138; }
-    .memory-stamp figcaption { margin-top: 4px; font: italic clamp(.79rem, 3vw, 1.1rem)/1 var(--serif); }
-    .personal-edition .calendar-divider { margin-top: 21px; margin-bottom: 14px; }
-    .preview-dates { margin: 15px auto 0; }
-    @media (max-width: 540px) {
-      .personal-edition .welcome { font-size: clamp(4.15rem, 17vw, 6.2rem); }
-      .personal-edition .teaser { font-size: .88rem; }
-      .memory-stamps { margin-top: 22px; }
-    }
   </style>
 </head>
-<body class="personal-edition">
+<body>
   <div class="frame" aria-hidden="true"></div>
   <main class="stage">
     <div class="botanical top" aria-hidden="true"></div>
@@ -377,8 +321,8 @@
     <button class="music" type="button" aria-label="Play music" title="Play music" aria-pressed="false"><span aria-hidden="true">♫</span></button>
     <section class="invitation" aria-labelledby="welcome">
       <p class="eyebrow postmark">December 1–12</p>
-      <h1 class="welcome" id="welcome">Dear <em>Advit,</em></h1>
-      <p class="teaser">i made you an advent calendar. then i realized it was missing a very important letter.</p>
+      <h1 class="welcome" id="welcome">A little letter <em>for Advit</em></h1>
+      <p class="teaser">Twelve days of little surprises, all for you.</p>
       <button class="open-letter" type="button" aria-label="Open your letter">
         <span class="spark a" aria-hidden="true">✦</span><span class="spark b" aria-hidden="true">✧</span>
         <span class="spark c" aria-hidden="true">✦</span><span class="spark d" aria-hidden="true">✧</span>
@@ -386,7 +330,7 @@
           <span class="paper-letter"><small>TO ADVIT</small> with love, Sahiti</span>
           <span class="fold left"></span><span class="fold right"></span><span class="fold bottom"></span>
           <span class="envelope-lines"></span>
-          <span class="flap"><span class="seal"><span class="seal-lettering">a+s</span></span></span>
+          <span class="flap"><span class="seal">♥</span></span>
         </span>
         <span class="eyebrow open-label">Open your letter <span aria-hidden="true">↗</span></span>
       </button>
@@ -398,17 +342,10 @@
         <span class="sr-only">Advit Calendar</span>
         <span aria-hidden="true">Adv<span class="word-swap"><span class="old-letters">en</span><span class="new-letters">i</span></span>t Calendar</span>
       </h1>
-      <p class="cal-letter">a little december edition of the museum of us ♡</p>
-      <div class="memory-stamps" aria-label="Three places from our story">
-        <figure class="memory-stamp"><img src="data:image/webp;base64,UklGRgwMAABXRUJQVlA4IAAMAADwNwCdASq0AIoAPj0ai0OiIaEWidVwIAPEsrFEOBYdx18Awwrq/i5NcV1Jd/p7QDsKfhyDRL/qS0lPv+A5Jfxr1mPMg9LegeoDbQf1P0Mefn56O+Nb0B/i65ltirCvne+2/8duA5jM/P3GVeKbxiX+D9Bv/Z/z3pL+n/YM/VffKf23JIfMazeQn+homyYe0HW3SoHsmexFjdeoDl9e82/Nbf6EW2oBSkBJwAOVIS9OUfmM3nq/D4P95o0kO256NCuis52/UqvOlFGckc/1GiwNunQ+/9osnBXF2WzSl2bx55EM68wvOCWIeq0RWnxJljubiX2rNwzfVmRFFhdvvudaNqslkzTSOtQm4TxIK4DAqs5E2F+T7VSmFRRxidNTfYgmE6qAddK/K3AcmwDC2mnZm//AgkrGlNyc84rV66pheGYurwWe7EFJBxs5K1tK+VnQFTsFrTWJW3/0F9N1lIORpkNqrNUBQudWquVzjMqX+nNA1DUwXZSId6D8b2gMoxrruQ2atZ6n1W1tQlZTB8Mikg1GaOl+jJc+ZWP292B88NYX7Chu0bgjcx3U1WlwoWn9ThMQqTm/vcfc3uISe8Rz1o64TdFyhIAA/vtzz+ZYJAlMPB//kGIUwp4A//wQN7qH0ZElo5PCaYtHtSYjHjxOXG90BOE9lZnc/RjVJf2bvrkRKqKHL4u/3l0EUWSfuwTwr2fAHg7UlmoCmCI8S1hdDUKfSflacm1iJQ0NGVs/8m0DRjok8meMu0ClukFF3NrVDMz7adH09v09acpa56sTXOdoifQE3+S142RNKTcTprrsjKFv5mfdgw8zh9Fw20k4Ef8vmSrgDbW9tNNlrgB95Jc66qb0l85JHnsTNEUX2RUVL98c/DgTpWb+VYNoIfeRaF0sEGq6CuWTmKru8voCa/XQsm4ZD2zTCwg09us9m+wd04Fg6Nds02xcoLzyg65WIq7FCyveIErWruA89HyuTjlVcSS0BeMh/PdeJ00G4/pp+XTWNar0pXMYAr7gDCQ2MG2k2fAmZ7rpVc/1tWv1+dzGeYDLSuq+8vA8933Qr6+o8L8Y/4M1ZRgxIAf9v+wSZP8i/XDnAdv9bxRpVK+ZrfwSon8a3lKtRxct9zqnuhalDs/ynzIXLs/x6+Hwp96yMhjeN/3L//CUN84M+37NUktJ71TCGVd/KOfhAx39lIb82ocAIXJOseVpqBYfCQIDbWw1fsgAjR6/PjX7Ha4W8ED5jm/UDf2pTwzTPpvEcjMv3n7GriJDCtbJTCUTNQESZBXUdbUiQ/d52ZZM6hqCCEAbUijcTyB6a4nETm0xHeHGTkNL6y0r3d+tpcKL15SKKyiIn9We4pLJO28bnnBmq+6rSmw5JW7MBU5SUTVewFQisODrm0Hd/TRCtb1TsUrEI9esyJ8vW/nKO67CP+cQPsQMOAXvJ90hBSfx2+LJk14GhyjCYmwnz7O+CfFQuKX7JuvcYBPT7W5936XDdtq1Jv6zX9s6zXNRnFqeDLE88a5ZDu/89ilBpk3Eq+vozGUc7RLOLEhna7QDtea6ZE3s0RfsxfXYJrdz4tuk7Nurz0rnlKSdrVx43F8HcKTtvAdfUbmQ88So4SMeqH6G+mUZY6bC4V9boiAHq/bkjvRRgnXiQedyARhghaRuzkmN7qOLYKrSU9f6PpmrfH01svuqInLUnxgVeefEuzBloBpupjpd9f0A4RZF8zuScOzwMNEA1Kls5GFlLzUSeoOfwF/4beS4qS9cl4jtIpDrIpYVVauj+6vbqUC9MhUSHD7FsuIV30/4JQLBSief+8g2PX1ytunwJjk/2iXHehlOUUolPpic8oyzqgxKAGQBpgPCk6QOnuMxYPo6E8ZWHtTypfGRsAgQ8gHf+LMF6p39wTgZGxbJsBl3lqCSPTO7Kk5n48WPSsR0yqApjfkucwAwdq3g873YYUd9L2B23qDAupcH6Y03J9yJ8hQmoKhyvI+/8LckP7WQFYfcLjwU0fYRXjPo/c9/Hg3pZkNMUL8EbTvOLUxn60LIJ/k1+UpToDKuAnV5yv4HiWIp1OKLEe6SVTqgn4YOQviT6DoTeRIO/yHt4epKEYYoFyn/IrZPCwaVkCdMlp7ScOtYH68bQ9mK8FnphLX5BSh/rN7FXd+7XmFPfxi/XoAiYjPQMxcKxEoZi2NkyW1YcqZg3mYZKLqm5xhLZbb+AwsqPxwutzln3cj50IbIh2lO2tFHZeoQNuGyG1Oe9glbBUQoBxTxi8WsmVU0aTxAwv98qr38aqPMT7qg9ihmAoXw9JLAYePqljgTa8xS4a4Tfgiweo8ac8oI9DKtsrrFpIQ4xV9hiUA6xG3iQpUksAx2uAhJharsq8SYOZP4/2FoDcQ9zIeQUUXDehegIeOLfBd2f8zKHSfZrBNuDCgnQBOIdhEoEbQ47nqrNETZYKYKx8KoJhrGFY+UKg2XkcZzpUxSH8YkyZXsc3B7NBUZoh8bLHHiiHsB0EWVsMXtz+7YA7mFdYWAVW5Y4vpZnjzTXY8eqW707B//NqEJ0WEXyaKT1SwM3I3NcX1SBSH6yssggH8nxMEUpJalbPDleHJRHtPcQU6LDhuFKB3PVwLZu/I52+kXw9h+VsWfFf/ghb5vjDN8KCmyAeMJ63LtuD5jJa/SIc6YXMbi8yhqwFv4yVk2/4KXPyD5mkL0mDJu8hNEk7FCRoDDj5N+ihaQVm2uOXIkCaLPAx4SpYQWgw7qpvaYk0D5kiV6lOwQq3GcCCQTiOE4P185rds2J8L5bRqEgDPIgpLWyOq4gPGmMZUzl4fo6hPFFAFq7ST0hE0qaGtPpga9me7jlicWp5dRGIZimx+8ppVpGiTruvgMJdSS92tWdw15mP+lci2MlunHxTzr+2rI5r9CvYbpit+O0NJvR3bbwbkQykR5/NkdMqevB8xTwB3JVT9Gg8Uzo0as610vMAtZMVW1QYLj/7OfMwQ1ZsoOQ64eXd/pSok0YH9X39p/s/guEQkavTtKd61aRDHPUzLPZOZWuSxPGmAdk+nncDOO8TveDnbrfvrMPLMt8ovkUkMx0OIEvhBiYjCKqLnrgst27YgJ7pqHih6A2yUNakx/G4GQhJcAyphx6sAOEk4iLYFmr7HSl8KJ644RZ+dGu/L4dp+czHGCmpb4iSDB62pUrMOyH3AoE1yUQoxWLU54YtHX0CMBVL0eWoovcl5lIDV5wpMqFuS4A/cGTzBy4VF58Fgq+PSYL4JreXFWOKyZnqIbFV+ZSD4y7A9fTnNEd3/q9oseXL+qAR3ympkZGh6hL0H/ekXQPDoukS9CocLia29NVhSSgGiUJI2Ju4B5II6WeDcSbjyq0O4/li/lCe/Fj1ktUr2OgYLltFcs9P6kVFLaVLDI1mPKHLDMsQqDRv1LaS4LJQnwBwsP2H53BJy5Jen/ekXO6TDgYbSJlGtimCodoTpbmSIiXUnfpgu0oaQGivtvn6VNX9kLoEoS2EqCbodACx3F85Vkiz1TpPKT62NCaL4UU6MlNqyxvecvNAk/f6CDo1ckFi2+ZgPKVSepesCzExDX6zwCP33S7s368Moc6OvRYo3MGsI5p9+7f09kn6oKPd8e8uyiacKR+DRPCjfyhQOGW81YM95ewgkCoLCauXx7z1dGqYCiNA2Ryb5CeTICxbLV1H+7aYz8OAI4PHXUJxLlhrK2U0UuwXwdjwRkkybjHDFen4ThlmOyK74WKFfpQpOw+ZJlDY+2PcJ+IXMJ6dKpQKhF063aEF88l/ROwYt8XYmsK8Kcvy0yrqhx7iXCT0kA6JF1UKe7HvQYR1YAnJ34gpHXOhzz4+vjMeTfFcxsE9p9O/nCGOA2H3cx+bVG0mHZ8mTjXB+N1OjSZYtGJ/h0Pw/6nxdLisEZxYPF5rjkzXF8WbBwWpfpQKLFI1Uj4M6z88kG4VKQKBq/vuNFwOUNGTyqmdfVTofi4l2Kem7bi6iff9HFVw0783q9kH0GEjU22d6l4g/qXveJSHo14p8PmaMzOypWuw0RmYAetacx2PBN7FjrOi/HQBi0ZJErYyBv3Xfnn2NE3/w6ilQAgzHYIY5kBzvkY7HDaysjm5xojHWCgAA=" width="180" height="138" alt=""><figcaption>Cabo</figcaption></figure>
-        <figure class="memory-stamp"><img src="data:image/webp;base64,UklGRkwNAABXRUJQVlA4IEANAADQNwCdASq0AIoAPj0ejESiIaETSdUEIAPEsbGwVGmvqN5ti7cMelIiOhShZC9DYofpOk27Q2Cz0XLv9vyOnzPJv+j+3DtEeYBzx/MB+s37Ee7L/uf1g93voAfsB1gH9j/3fsFfr16cXsgf2//p+k7mFPV7+x3p1vW/KF/c/yM+M/3AdUp+MHqp/t35R8dNLX6gXsZ8m/vn2hejz+o/k7zG/+g9SP6X/uvMvoCfi3/Mf271Xv2/+8/ut/jPdb8yf8z/H/i19hH6Z/8D+2+0j68v2Z9lf9vine8fjN/0dSmzX1OWS5Ox79HSInaFWVhhp1O9TkemIslM6g/vgcXoJZuih+ldmDuNCxBOOKpJ7m7+mWDw7QAEQDRAAjqOhFSELdran/rZ/tiO+2vxtziHA1gCqzIlGpuGlWVnfArc/An8ZqzVOrFsn9mZiAsbF3+O+XpzGg2DdOjxrclyBb+V6HNA4/Qb3NBC6TM95oFIlxEBloBzAei+KbCSft9ONVJlBCk/VEDtxp4iEPOLr/x6Aqg/ourfSLoSEjKNokUZIRNB4dDjpRLq/M0z0Xr4z7Y5XXJBD7Mm2Y6UeYSoF7gKETr7KA6rY7VVIAD+/GsSyK0PbBa/pDLatWlThdmNeCbaCKalKkSnfWqBlD6S/yQQGPJjnU7yi797F1D4iDpAGmiLp7dVNtfhjh5iXwBUsra7R51PRT5jDz9mrrM13sVT06jIPSDG6aYXqdxolzCv5iurNZNyLat3exMC0kNHPSgq/FmtwwpQhn8eMxRcMLbbDWYxQ9macW5UxFkk3IvIClF5ylAvs5wKPXv4bWyN+g6i8NYF9+k6wj+Qaf8qrcQI+3a8AqQYmrxu9UcNe8IjL+TfftJ1SLSnQuqInGGpWwCJdqomzlC/5HrKSiGRCO7XorW3/LraRMVmX5yeiTn87uoGV30cFq7xTz4H/XeWxztleM/+GQXB88HnOLP5CNAprQAD8hkxJF9Q5t8dNGsyejSTUn/e60rfZkLv8TZeHXoE8LMCMA/i0dwdV1MS21jX6/XUeVUbychhX5/rOiYoJfuzpNxy8uG9nC/xfdV2BgsTFL6JGVtO8BmUTvXUdMoe8Bg4dyYyP2vPcuETvmGlTg0EzL0D7sk24k0x9yR5BXV6o1meVwVpzaxHZyJ6kyoFUCnp7fB7xPmx4Kh3O9jGIf0UumhwS0lTtgM8NJVeiDWd3P4sgZoO1ipmi5KrMzptXLyhXL6XJPpDq6Tl+Z1UE9rKFE/v1uVAQfrlg2nqvTYvlz+0tFat7cu0j26QItee7ahtYxqF9SXaaBzhyx9QQQldFcmgV69L6w1zh01gF9YD8rgLKnFNqMvwyPak2UOYdHe1PxA3kUkbjx/v59vf8hAXGIlydZR49E5KYDVbasr/8eWQk6agazjJDytY0reS2jJpq/eZiDkVk96dzbLfiJlfAXLPpxb3pdloD000BPM3JB0F9c4WeZaor2XaW+OgqkOUpaPxmhvbn3bPDnoRHBppVf5fmEUqXvZi366sH0F/zSKMvh6VfMyl8/IXNvZqIL3UYBH9/mkdqCYWVep4yGzeMQ/4ooNpVKX1k+HUPQYgLi2u0krTF7tV6c7npnUBv/RoL5Upqnf2EoX438IkXfg2obV1qKDSFT1jU1r+vtDgH14QaN/Gvh/QJYbNdd0tNwaBIGSyPMfa7ecABjIzzuHJO0OXY8ZXKWnZx3jQHPh1a4+P9//yw8qz/otlBw+djT6vLrv/emkap/YK+TvH+T2sZacRuZvrAmsEz2+sZnQktnwvfM7BHhqBE9grWPi2OVaBqccEAWf8ECsY2eMIw7V2p2N+bu0toACu2q5b8GVDGB0+R0VEIPeD9sq4yi9AjTgWCJqKBTMA9AGrlayuQaDngyeDc0oVoUaDlm1v1wReqHyOfYn3wIe5p6dDSDwxQJIpN596QUcQ+FXMiXkmO5voH9gSLPOx3XrsKlbxYSlBym9lU1y46LM9eZpeX7G8laNQv/Onf79GKII0k/PEollflHeT6F4/4OAG/7A+8SmTYlpF9WLDp6l9VnrNR0vJ85YEUX0qPy9tyx56hfcfiY5ZqxVkBAfi8HIsStepyv72v+YUclTt4m5/nCeW4Vp9MKzU8nUMHNkLFMp0QniIEIau1orSB8B/yd4fVFyZed7cZP3ywQt04pNS8PFH6pkS4tHkxQ6SvJhTnwGuu4khILeb+BGMNquGwH5IZV9cGBMP39FugpGCsKXGwk5OIOAL6rNBeZ84jiT/rLu4484eAUapo5KO3yIOk0BcMXd/5c/5Hj1/TqwypCXBeWMNRXylomhQG1moxAUxgpqHQZEMvEzGukvm3nt5s5t+GL9ZCfAXefFrhqoKJ8xP1CJ+tLR8POrv1tSFVAjczwOAmPQb304mXK7Kivk2OeJVp8SQPwzxZPIRBzCrtnq7zy/sP5MZ//Iqfmk1RyNffR/t37uBW88XX2+U2qCP9tOnl5GNGyoFxC7DnF07KKwHdaDjWxlXWTzuIvwx2v4kAVCpDiHN6dpc7/WnA2UeFM9eWuDfgb/DOt31MpHnBdzdugjz38Gx/+r5Q541tUmcCckb2jF+gqzCRlsPzUWhKDYoIeXZPrb1ceFhA0chzccx0PprnQR7T79wsdPfyNeFQq2KbKFRXMEWJs5no9mEI6ZZb0GGHcziAKM8C2dhv277H+DLvl4ad64j2X3n8AjH20BPhIEDC/qUoWeQf1i9U17GaZ2hSsCkyKuPo64Bqoc/Tl5vlDC7/+1lX1w+e4dupeC1JW2omQSEPc17pL5q0gmLLDGI4dCuMmCldIdqBpTr5KwI1PjuflPSR3ghAid40RORIfKDt2WT+biGfUpn/nefqbzrwOJL8T4oDp5Sht7OZDcEB+9z2hrrRsMZ82IYr1mv5EqyMjO9BLXKVkVeqetnfcPk7orcVMY/uN4GGvJknt2DxP8fObGCrDOizCNlv8KJdZXID77DBK1GYNyUbYw+l8QMpPbTgBltex+Rgzi0viO4/ZBIq5VDPrlshjuHMumKRtAJhpq1sPGI5pkZeowfh0TkDHs1lyKPr6s4re1dVRncPEM61+cMIDacbUhA1NblOe+QCvuXrWzkgpeJLKxnqcoYFtkYPaAASeL3jKqOWrLPTpTdxQ8dCjZ6yg53v1XUu34uR+mXuJfjKBUJ3+MlubalkX8fppnn6vrnQPvMsXCTe1jZewRuhueSrPbuQT2r2yfi00wgzAfjcKwT96JxWf95QHz6dba6AeIw7URT8pAK/4EgrCXaNkQkHQE8ffmmkQyMX69MWMVyrovJC+4Le4unPHEs3Chy+15ni3z4ORyzW4scujebm+NucPsxXShyvopEjtFnriX4xaJGgja3y21ZX/5OyflL6R7sBnHmxE6ttzYh/cgDB3fpWU7hNMQI6hXt7ZS8Qh9QMhaGvCr/LRbwC/lKxOCeuqWvEkF1i24BD9o5hl4/i74jlcd0NPltGIEldBCvA26CW8Utukx/R++Ev8Z5PkvAOWw7SBEsVCGEdwIr3OMdNf4QrWZnTCW91i78JsohC5mL7YDUIp4lKjCEh+UU3G+pgd8hWu7/INrYfiavqMLRXP8zmpEkngpvbiH/+KrjtpqkyifcnTR8J1hz1SW7/lGmdVWEKLf9NHDWPkI++ZByq4QBkK9k0sBPnBwl1+mHYkce+Qy/UcAP4Y4oMCoeN0ZfzAz7wA0YqgfgusYbllnrH5w7vc2J0i2Y6BugLJX1zy0XnmgfV9AVWy4s3wqbWlktP3/XNIHgicplzVWPK7x4ys/qa/34xsmavdc+9+ZFTFMkCiiiGZjAAOnzQjjyvtXvfDKw9HXt/gP221YXagg10QdxGUWHqNZPZM+HyNmAwxMrpSxvZvWKZBIWrmtyfdhKWDAksgl1Bd+7fygvAqebkGXBGVSd3TEzwkZDXDyh2/+tv05mMfF2CCjvYO0q2ZVFOxeqkQwApxSCq759cB2UCZ5pFQnc6syKHaDGx3sT28dcIkaU5AhT0N62vPVa+mHAcCtdjlJJzKosxT6J+Sw9wt4zG7bwu6mEjrKjjBcRjyxT1gSkU5eBCpyWiCbbCmCdP6RKipO+kkADLGTWCmGJl07PxFaRBwkwLlOOTJrNEdD75xLQ/rstIxewo2jsrVLUW8hpBfMGh5IKb5UT+saN92/W9cmdYncKuZI95FqVhEQ2o9pI97Lqs3xfpMAgUr2fc6EEDHg5Fu7heRvGxLaUgrvkveIOmyfLqCqFQvrwjUyyY0mOXansHvLDYtQEqTV2zygoeJwUvIE8yysRg/BmBmdg2/9O5TZrOFCSzXw056C+mEdoDfOwJmuxLhCgGPm2bKEFRc02U6ja75JhUj2CWeMvpGaZADv93Pj/pA9kxQvdpheBnsBjeM+W0Qc/E1ROPGJ+lbRHwoADjkehocJZzSEXrnxq4S+jZg3OnVjqdfJ3BFp5Flc1aTtpChtda2MdjKJGV+NZ0SIaPYTZzgbfIglVBw1ZAKb83bFYsAAAAA==" width="180" height="138" alt=""><figcaption>First Disney</figcaption></figure>
-        <figure class="memory-stamp"><img src="data:image/webp;base64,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" width="180" height="138" alt=""><figcaption>Summer apt.</figcaption></figure>
-      </div>
-      <p class="calendar-intro">from Stupid Cupid to our summer apartment, i keep finding things from our life that i want to save. so i put a few of them here for your birthday. open one envelope every day.</p>
+      <p class="calendar-intro">Hi Advit, I made you a little countdown to your birthday.<br> Open one envelope each day. ♡</p>
       <div class="calendar-divider" aria-hidden="true">✦</div>
       <ol class="doors" aria-label="December calendar"></ol>
       <p class="signoff">love, Sahiti</p>
-      <button class="preview-dates close-card" type="button" aria-pressed="false" hidden>Preview all 12 notes</button>
     </section>
     <noscript><p style="padding: 20px; text-align: center">Turn on JavaScript to open your letter.</p></noscript>
   </main>
@@ -422,18 +359,18 @@
 
   <script>
     const messages = [
-      ["hi handsome", "i can’t be there every time you get ready, so here’s a little something that can. please tell my favorite face i said hi."],
-      ["my favorite part of airports", "we’ve done enough airport goodbyes. i like the part where i get to see you again. also, when you open today’s gift, obviously i need to know how high you can go."],
-      ["the Cabo data plan saga", "remember how we said we’d see how we felt about getting data once we got there? still makes me laugh. i’d go back to Cabo with you in a heartbeat."],
-      ["first Disney, first ily", "if i could pull one day out of my camera roll and hold it in my hands, it would be our first Disney trip. i still think about that first ily. ♡"],
-      ["our summer apartment", "i miss that little apartment sometimes. mostly i miss getting to call it ours. if you could spend one more evening there, what would we do?"],
-      ["made by Advit", "i love watching you build things. you’ll have an idea for something and then i get to watch it become an actual thing. it makes me want to build more stuff with you."],
-      ["the lantern part", "can we watch Tangled again sometime? i want to get to the floating lanterns and look over and see you watching them with me."],
-      ["if we were a Catan board", "Cabo would be a port, the summer apartment would be a settlement, and Disney would be the landmark i’d keep trying to build toward. you’d probably have a better strategy."],
-      ["the next good hello", "the thing i wanted most when we were long distance was a random evening with you. now i get to have those. i hope i never get too used to that."],
-      ["one more thing for the museum", "if we added one thing to the Museum of Us from this year, what would you put in it? something small is allowed. i want to hear your answer."],
-      ["stupid cupid", "i still think it’s very funny that our first kiss was at a place called Stupid Cupid. of all the places. happy almost birthday, advit."],
-      ["happy birthday, advit ♡", "i love that there’s a version of us at Stupid Cupid who had no idea about Cabo or Disney or the little apartment yet. i think they’d be so excited to see us now. i love you."]
+      ["Hello, handsome.", "Today’s surprise has a very good view of my favorite face."],
+      ["A little lift", "For the part of you that still wants to see how high you can go."],
+      ["Where to next?", "For all the places we haven’t seen together yet."],
+      ["Out of the camera roll", "Some of my favorite moments with you deserve a spot we can actually see every day."],
+      ["An ordinary little thing", "I love the way a completely ordinary day can turn into one of my favorite stories when I spend it with you."],
+      ["Make something weird", "I love that you can look at a pile of random things and see something to make. Show me your next ridiculous idea first."],
+      ["Pick a movie with me?", "I want the couch, a blanket, and the part where we spend almost as long picking the movie as watching it."],
+      ["Just one more round", "I love playing games with you, even when ‘one more round’ is the least believable thing either of us has said all night."],
+      ["A little time capsule", "Think of one tiny thing from this year that you’d save forever. Tell me yours and I’ll tell you mine."],
+      ["A wish for you", "I hope this next year gives you plenty of time for the things that make you lose track of it."],
+      ["Birthday eve", "One more sleep. I’m so glad the world gets to have you in it, and that I get to know you this close."],
+      ["Happy birthday, Advit!", "I love the life we’re making together. I’d pick you for all the big adventures and all the little Tuesdays in between. ♡"]
     ];
 
     const invitation = document.querySelector(".invitation");
@@ -449,9 +386,6 @@
     const music = document.querySelector(".music");
     const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
     const storageKey = "advit-calendar-2026-opened";
-    const recipientDate = new Intl.DateTimeFormat("en-US", {
-      year: "numeric", month: "numeric", day: "numeric", timeZone: "America/Los_Angeles"
-    });
     const opened = new Set();
     try {
       const remembered = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
@@ -461,30 +395,12 @@
       }
     } catch { /* The calendar can still open in browsers that block storage. */ }
 
-    const previewDates = document.querySelector(".preview-dates");
-    let previewAll = false;
-    if (window.location.protocol === "file:") {
-      previewDates.hidden = false;
-      previewDates.addEventListener("click", () => {
-        previewAll = !previewAll;
-        previewDates.setAttribute("aria-pressed", String(previewAll));
-        previewDates.textContent = previewAll ? "Use real unlock dates" : "Preview all 12 notes";
-        updateDoors();
-      });
-    }
-
-    function availableThrough(now = new Date()) {
-      if (previewAll) return Infinity;
-      const parts = Object.fromEntries(recipientDate.formatToParts(now).map(part => [part.type, Number(part.value)]));
-      return parts.year * 10000 + parts.month * 100 + parts.day - 20261200;
-    }
-
     const buttons = messages.map((_, index) => {
       const day = index + 1;
       const item = document.createElement("li");
       const button = document.createElement("button");
       button.type = "button";
-      button.className = day === 12 ? "door birthday" : "door";
+      button.className = day === 12 ? "door available birthday" : "door available";
       const number = document.createElement("span");
       number.className = "door-day";
       number.textContent = day;
@@ -498,36 +414,23 @@
     });
 
     function updateDoors() {
-      const lastAvailable = availableThrough();
       buttons.forEach(({ button, state }, index) => {
         const day = index + 1;
-        const available = day <= lastAvailable;
-        const read = available && opened.has(day);
-        const description = read ? "Read again" : available ? "Open" : "Sealed";
-        button.classList.toggle("available", available);
+        const read = opened.has(day);
+        const description = read ? "Read again" : "Open";
         button.classList.toggle("opened", read);
-        if (day === lastAvailable) button.setAttribute("aria-current", "date");
-        else button.removeAttribute("aria-current");
         state.textContent = description;
         button.setAttribute("aria-label", `December ${day}${day === 12 ? ", birthday" : ""}. ${description}`);
       });
     }
 
     function showCard(day) {
-      const available = day <= availableThrough();
+      const [heading, copy] = messages[day - 1];
       cardDate.textContent = `December ${day}`;
-      if (available) {
-        const [heading, copy] = messages[day - 1];
-        cardHeading.textContent = heading;
-        cardCopy.textContent = copy;
-        if (!previewAll) {
-          opened.add(day);
-          try { localStorage.setItem(storageKey, JSON.stringify([...opened])); } catch { /* Progress stays in this tab. */ }
-        }
-      } else {
-        cardHeading.textContent = "Still sealed";
-        cardCopy.textContent = `This one opens on December ${day} at midnight Pacific time. ♡`;
-      }
+      cardHeading.textContent = heading;
+      cardCopy.textContent = copy;
+      opened.add(day);
+      try { localStorage.setItem(storageKey, JSON.stringify([...opened])); } catch { /* Progress stays in this tab. */ }
       updateDoors();
       card.showModal();
     }
@@ -552,12 +455,6 @@
         title.focus({ preventScroll: true });
       }, reducedMotion.matches ? 0 : 930);
     });
-    document.addEventListener("visibilitychange", () => {
-      if (!document.hidden && !calendar.hidden) updateDoors();
-    });
-    window.setInterval(() => {
-      if (!calendar.hidden) updateDoors();
-    }, 15000);
 
     // Original score in 3/4, for two soft plucked voices.
     const score = [
